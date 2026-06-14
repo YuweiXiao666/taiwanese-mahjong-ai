@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>麻將模擬</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="tableBackground">
+      <property name="styleSheet">
+       <string>background-color: rgb(0, 128, 0);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+
+       <!-- 左側 -->
+       <item row="1" column="0">
+        <layout class="QVBoxLayout">
+         <item>
+          <layout class="QGridLayout" name="leftDiscardGridLayout"/>
+         </item>
+         <item>
+          <widget class="QLabel" name="wall4">
+           <property name="styleSheet">
+            <string>background-color: rgb(0, 0, 128); border: 2px solid black;</string>
+           </property>
+           <property name="text">
+            <string>玩家4</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+
+       <!-- 上方 -->
+       <item row="0" column="1">
+        <layout class="QVBoxLayout">
+         <item>
+          <layout class="QGridLayout" name="topDiscardGridLayout"/>
+         </item>
+         <item>
+          <widget class="QLabel" name="wall3">
+           <property name="styleSheet">
+            <string>background-color: rgb(0, 0, 128); border: 2px solid black;</string>
+           </property>
+           <property name="text">
+            <string>玩家3</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+
+       <!-- 右側 -->
+       <item row="1" column="2">
+        <layout class="QVBoxLayout">
+         <item>
+          <layout class="QGridLayout" name="rightDiscardGridLayout"/>
+         </item>
+         <item>
+          <widget class="QLabel" name="wall2">
+           <property name="styleSheet">
+            <string>background-color: rgb(0, 0, 128); border: 2px solid black;</string>
+           </property>
+           <property name="text">
+            <string>玩家2</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+
+       <!-- 中央 -->
+       <item row="1" column="1">
+        <layout class="QVBoxLayout" name="centerInfoLayout">
+         <item>
+          <widget class="QLabel" name="gameInfoLabel">
+           <property name="text">
+            <string>東風場 東一局&#10;莊家：南家</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+           <property name="styleSheet">
+            <string>
+             background-color: orange;
+             color: white;
+             font-size: 16px;
+             font-weight: bold;
+             padding: 10px;
+             border-radius: 10px;
+             border: 2px solid white;
+            </string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+
+       <!-- 下方 -->
+       <item row="2" column="1">
+        <layout class="QVBoxLayout">
+         <item>
+          <layout class="QGridLayout" name="bottomDiscardGridLayout"/>
+         </item>
+         <item>
+          <widget class="QLabel" name="wall1">
+           <property name="styleSheet">
+            <string>background-color: rgb(0, 0, 128); border: 2px solid black;</string>
+           </property>
+           <property name="text">
+            <string>玩家1</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
+
+
+
+
+
+
